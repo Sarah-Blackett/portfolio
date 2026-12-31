@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!--
+    Sarah Blackett Portfolio
+    This website was created WITHOUT vibecoding.
+    A template was used as a reference.
+
+    Referenced webpage template:
+    Tooplate 2169 Hustle Bee
+    https://www.tooplate.com/view/2169-hustle-bee
+    Free HTML CSS Template
+
+    Referenced basic html building blocks:
+    https://www.w3schools.com/howto/howto_website.asp
+
+-->
+   
+<meta charset="UTF-8">
+<meta name = "viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/3/w3.css">
+<style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+/* Style the header */
+.header {
+  padding: 20px;
+  text-align: center;
+  background: #000000;
+  color: white;
+}
+
+/* Increase the font size of the h1 element */
+.header h1 {
+  font-size: 40px;
+}
+</style>
+
+<body>
+    <div class="header">
+        <h1>Sarah Blackett</h1>
+        <p>Mechanical Engineering. Music Technology. Research. Design. Softball. Drums. Violin.</p>
+    </div>
+
+    <!--Navigation-->
+    <nav class="w3-bar w3-black">
+        <!-- <header style="font-size:48px; font-weight:bold;">Sarah Blackett</header> -->
+        <a href="#home" class="w3-button w3-bar-item">Home</a>
+        <a href="C:\Users\sarah\OneDrive\Documents\portfolio\research.html" class="w3-button w3-bar-item">Research</a>
+        <a href="C:\Users\sarah\OneDrive\Documents\portfolio\projects-builds.html" class="w3-button w3-bar-item">Projects/Builds</a>
+        <a href="C:\Users\sarah\OneDrive\Documents\portfolio\music.html" class="w3-button w3-bar-item">Music</a>
+        <a href="aboutme" class="w3-button w3-bar-item">About Me</a>
+        <a href="C:\Users\sarah\OneDrive\Documents\portfolio\resume.html" class="w3-button w3-bar-item">Resume</a>
+        <a href="C:\Users\sarah\OneDrive\Documents\portfolio\contact.html" class="w3-button w3-bar-item">Contact</a>
+    </nav>
+
+    <!-- Slide Show -->
+    <section class="w3-center">
+      <img class="mySlides" src="home.gif" style="width:100%">
+      <!--
+      <img class="mySlides" src="yoyopile54.jpeg" style="width:100%">
+      <img class="mySlides" src="hornpile542.jpeg" style="width:100%">
+      -->
+    </section>
+
+    <!-- Description -->
+    <section class="w3-container w3-center w3-content" style="max-width:1000px">
+      <h2 class="w3-wide">Welcome!</h2>
+      <p class="w3-opacity"><i>Thanks for stopping by.</i></p>
+      <p class="w3-justify">My name is Sarah and I'm a Mechanical Engineering junior at MIT with a focus in Acoustics and Audio Systems and a minor in Music Technology. I take great pride in my work, and hope you’ll find something here that inspires you. In this portfolio, you’ll find examples of my research and design, often inspired by audio and the experience of sound.</p>
+      <p>Pardon any dust, I'm new to HTML and avoiding vibecoding for this website!</p>
+    </section>
+
+
+    <!-- Descriptive Art. -->
+    <section class="w3-row-padding w3-center w3-light-grey">
+      <article class="w3-third">
+        <p>RESEARCH</p>
+        <img src="horn_research_art.png" alt="Horn Research" style="width:100%">
+        <p>Testing Loudspeaker Horns</p>
+     </article>
+     <article class="w3-third">
+        <p>DESIGN</p>
+        <img src="build_art.png" alt="Passive Speaker" style="width:100%">
+        <p>Various Build Projects</p>
+      </article>
+      <article class="w3-third">
+        <p>MUSIC</p>
+        <img src="music_art.png" alt="Music" style="width:100%">
+        <p>Composition, Performance, Production</p>
+      </article>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="w3-container w3-padding-64 w3-center w3-black w3-xlarge">
+      <a href="#"><i class="fa fa-facebook-official"></i></a>
+      <a href="#"><i class="fa fa-pinterest-p"></i></a>
+      <a href="#"><i class="fa fa-twitter"></i></a>
+      <a href="#"><i class="fa fa-flickr"></i></a>
+      <a href="#"><i class="fa fa-linkedin"></i></a>
+
+    </footer>
+
+
+
+    <script>
+    // Automatic Slideshow - change image every 3 seconds
+    var myIndex = 0;
+    carousel();
+
+    function carousel() {
+      var i;
+      var x = document.getElementsByClassName("mySlides");
+      for (i = 0; i < x.length; i++) {
+        x[i].style.display = "none";
+      }
+      myIndex++;
+      if (myIndex > x.length) {myIndex = 1}
+      x[myIndex-1].style.display = "block";
+      setTimeout(carousel, 3000);
+    }
+    </script>
+
+</body>
+
+
+</html>
